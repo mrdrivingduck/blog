@@ -281,6 +281,7 @@ export const sidebarEn: SidebarConfig = {
           children: [
             "/notes/PostgreSQL/PostgreSQL ANALYZE.md",
             "/notes/PostgreSQL/PostgreSQL Atomics.md",
+            "/notes/PostgreSQL/PostgreSQL Buffer Ring.md",
             "/notes/PostgreSQL/PostgreSQL CIC.md",
             "/notes/PostgreSQL/PostgreSQL COPY FROM.md",
             "/notes/PostgreSQL/PostgreSQL COPY TO.md",
