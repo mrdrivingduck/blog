@@ -23,6 +23,8 @@ Nanjing, Jiangsu, China
 
 ## Project setup
 
+Use Node.js 26 LTS and the pnpm version pinned in `package.json`.
+
 ### Install dependencies
 
 ```bash

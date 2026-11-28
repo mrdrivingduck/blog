@@ -1,5 +1,5 @@
 import { defineUserConfig } from "vuepress";
-import { defaultTheme } from "@vuepress/theme-default";
+import { themeClassic } from "@vuepress/theme-classic";
 import { docsearchPlugin } from "@vuepress/plugin-docsearch";
 import { navbarEn, sidebarEn } from "./configs";
 import { viteBundler } from "@vuepress/bundler-vite";
@@ -17,7 +17,7 @@ export default defineUserConfig({
     },
   },
 
-  theme: defaultTheme({
+  theme: themeClassic({
     logo: "/images/avatar.png",
     repo: "https://github.com/mrdrivingduck/blog",
 
@@ -46,7 +46,7 @@ export default defineUserConfig({
     docsearchPlugin({
       appId: "Y0FX1JHUAF",
       apiKey: "508aac0c126f42fca77dcf28bc027dc8",
-      indexName: "mrdrivingduck",
+      indices: ["mrdrivingduck"],
       locales: {
         "/": {
           placeholder: "Search Documentation",
