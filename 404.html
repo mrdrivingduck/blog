@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.32" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      [data-theme='dark'] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background-color: var(--vp-c-bg);
+      }
+    </style>
+    <script>
+      const useChoice = localStorage.getItem('vuepress-color-scheme')
+      const systemStatus =
+        'matchMedia' in window
+          ? window.matchMedia('(prefers-color-scheme: dark)').matches
+          : false
+
+      if (useChoice === 'light') {
+        document.documentElement.dataset.theme = 'light'
+      } else if (useChoice === 'dark' || systemStatus) {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+    <link rel="icon" href="/blog/images/favicon.jpg"><title>Mr Dk.'s Blog</title><meta name="description" content="A Tiffany-twisted perfectionist. 🍬">
+    <link rel="preload" href="/blog/assets/style-KkTa41K_.css" as="style"><link rel="stylesheet" href="/blog/assets/style-KkTa41K_.css">
+    <link rel="modulepreload" href="/blog/assets/app--kImmS9Z.js"><link rel="modulepreload" href="/blog/assets/404.html-Dqlqer1v.js">
+    
+  </head>
+  <body>
+    <div id="app"><!--[--><div class="vp-theme-container" vp-container data-v-73b89234><main class="page" data-v-73b89234><div vp-content data-v-73b89234><h1 data-v-73b89234>404</h1><blockquote data-v-73b89234>There&#39;s nothing here.</blockquote><a class="route-link" href="/blog/" data-v-73b89234>Take me home</a></div></main></div><!--[--><!----><!--]--><!--]--></div>
+    <script type="module" src="/blog/assets/app--kImmS9Z.js" defer></script>
+  </body>
+</html>
